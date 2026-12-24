@@ -1,7 +1,11 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:61afef&height=180&section=header&text=Azo%20%C4%B0smail&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=Software%20Engineering%20%7C%20AI%20%26%20Computer%20Vision%20%7C%20Full-Stack&descSize=16&descAlignY=68" alt="Header Banner" />
+</p>
+
 # 💫 Hi there, I'm Azo İsmail! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61AFEF&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+%F0%9F%8D%93;Passionate+about+ML+%26+Full-Stack+Dev;Building+Smart+%26+Scalable+Systems;Always+Learning+%26+Exploring+New+Tech" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61AFEF&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+%40+K%C4%B1rklareli+University;AI%2C+Machine+Learning+%26+Computer+Vision+Developer;Full-Stack+Web+%26+Enterprise+Systems+Builder;Exploring+UAV%2C+IoT+%26+Scalable+Architectures" alt="Typing SVG" />
 </p>
 
 ---
@@ -9,8 +13,8 @@
 ### 👨‍💻 About Me
 
 🎓 **Software Engineering Student** @ [Kırklareli University](https://www.klu.edu.tr/)  
-💡 Passionate about **Machine Learning**, **Software Architecture**, and **Full-Stack Development**.  
-🚀 Currently working on software technical debt analyzer & web platform projects.  
+💡 Passionate about **Artificial Intelligence**, **Computer Vision**, **Software Architecture**, and **Full-Stack Development**.  
+🚀 Building **ML-powered analyzers**, **real-time OpenCV/IoT systems**, **enterprise web platforms (.NET / Laravel)**, and **engineering simulations**.  
 📫 Email: **ismailazo260@gmail.com**  
 🔗 LinkedIn: [linkedin.com/in/ismailazo](https://www.linkedin.com/in/ismailazo)  
 
