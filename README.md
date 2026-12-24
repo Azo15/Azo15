@@ -15,8 +15,18 @@
 🎓 **Software Engineering Student** @ [Kırklareli University](https://www.klu.edu.tr/)  
 💡 Passionate about **Artificial Intelligence**, **Computer Vision**, **Software Architecture**, and **Full-Stack Development**.  
 🚀 Building **ML-powered analyzers**, **real-time OpenCV/IoT systems**, **enterprise web platforms (.NET / Laravel)**, and **engineering simulations**.  
-📫 Email: **ismailazo260@gmail.com**  
-🔗 LinkedIn: [linkedin.com/in/ismailazo](https://www.linkedin.com/in/ismailazo)  
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ismailazo" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:ismailazo260@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/Azo15/portfolio" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
+  </a>
+</p>
 
 ---
 
