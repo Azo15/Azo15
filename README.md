@@ -89,14 +89,19 @@
 
 ### 📌 Featured Projects
 
+#### 🤖 **AI, Computer Vision & Data Science**
 | Project | Tech Stack | Description |
 | :--- | :--- | :--- |
-| **[ML-Based-Software-Health-Technical-Debt-Analyzer](https://github.com/Azo15/ML-Based-Software-Health-Technical-Debt-Analyzer)** | `Python`, `Machine Learning` | Machine Learning-powered CLI tool analyzing Git history, code complexity metrics to estimate Technical Debt & Software Health. |
-| **[Smart-Driver-Monitoring-System](https://github.com/Azo15/Smart-Driver-Monitoring-System)** | `Python`, `OpenCV`, `MediaPipe`, `Arduino` | Real-time AI & IoT driver monitoring system using OpenCV, MediaPipe Face Mesh & Arduino for drowsiness, fatigue, phone usage, and distraction detection. |
-| **[Dormitory-Management-System](https://github.com/Azo15/Dormitory-Management-System)** | `Java`, `Swing`, `SQLite`, `MySQL` | Java & Swing-based Dormitory Management System built with 6 software design patterns (Bridge, Factory, Builder, Observer) supporting SQLite & MySQL. |
-| **[STAJ22001](https://github.com/Azo15/STAJ22001)** | `Blade`, `Laravel`, `Tailwind CSS`, `Alpine.js` | Modern & aesthetic Library Management System built with Laravel 11, Tailwind CSS & Alpine.js featuring multi-role management and Glassmorphism UI. |
-| **[ilac-veri-eslestirme](https://github.com/Azo15/ilac-veri-eslestirme)** | `Jupyter Notebook`, `Python` | Veri Madenciliği dersi kapsamında farklı standartlardaki iki ilaç veri setini (TİTCK ve ATC) NLP ve Bulanık Eşleştirme (Fuzzy Matching) algoritmaları kullanarak birleştirme projesi. |
-| **[hastane-ai-platform](https://github.com/Azo15/hastane-ai-platform)** | `HTML`, `Flask`, `LightGBM`, `Anthropic Claude` | Flask + LightGBM + Anthropic Claude ile geliştirilmiş Hastane Kurumsal Yapay Zeka Platformu. Yapay Zeka randevu tahmin modülü ve IT destek chatbot sistemi içerir. |
+| **[ML-Based-Software-Health-Technical-Debt-Analyzer](https://github.com/Azo15/ML-Based-Software-Health-Technical-Debt-Analyzer)** | `Python`, `Machine Learning`, `PyDriller` | ML-powered CLI tool analyzing Git history and code complexity metrics (McCabe & Halstead) to estimate Technical Debt & Software Health. |
+| **[Smart-Driver-Monitoring-System](https://github.com/Azo15/Smart-Driver-Monitoring-System)** | `Python`, `OpenCV`, `MediaPipe`, `Arduino` | Real-time AI & IoT driver monitoring system using OpenCV, MediaPipe Face Mesh & Arduino for drowsiness, fatigue, and distraction detection. |
+| **[ilac-veri-eslestirme](https://github.com/Azo15/ilac-veri-eslestirme)** | `Jupyter Notebook`, `Python`, `NLP` | Data mining project matching two pharmaceutical datasets (TİTCK & ATC) using NLP and Fuzzy Matching algorithms. |
+
+#### 🌐 **Full-Stack & Enterprise Systems**
+| Project | Tech Stack | Description |
+| :--- | :--- | :--- |
+| **[Dormitory-Management-System](https://github.com/Azo15/Dormitory-Management-System)** | `Java`, `Swing`, `SQLite`, `MySQL` | Java & Swing-based Dormitory Management System built with 6 software design patterns (Bridge, Factory, Builder, Observer). |
+| **[STAJ22001](https://github.com/Azo15/STAJ22001)** | `Blade`, `Laravel 11`, `Tailwind CSS`, `Alpine.js` | Modern Library Management System featuring multi-role management and a Glassmorphism UI. |
+| **[hastane-ai-platform](https://github.com/Azo15/hastane-ai-platform)** | `Flask`, `LightGBM`, `Anthropic Claude` | Enterprise Hospital AI Platform featuring a No-Show appointment prediction module and an IT support chatbot. |
 
 ---
 
