@@ -123,9 +123,10 @@
 ### 📊 GitHub Activity & Metrics
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Azo15?label=Followers&style=for-the-badge&color=61afef&logo=github" />
-  <img src="https://img.shields.io/badge/Contributions-650%2B-98c379?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/github/stars/Azo15?label=Stars&style=for-the-badge&color=e5c07b&logo=github" />
+  <img src="https://img.shields.io/github/followers/Azo15?label=Followers&style=for-the-badge&color=61afef&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/badge/Contributions-650%2B-98c379?style=for-the-badge&logo=github" alt="Contributions" />
+  <img src="https://img.shields.io/github/stars/Azo15?label=Stars&style=for-the-badge&color=e5c07b&logo=github" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=Azo15&color=c678dd&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
 </p>
 
 <p align="center">
@@ -134,7 +135,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Azo15&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Azo15&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
@@ -144,5 +145,5 @@
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:61afef&height=100&section=footer" alt="Footer Wave" />
 </p>
