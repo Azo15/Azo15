@@ -94,11 +94,20 @@
 | :--- | :--- | :--- |
 | **[ML-Based-Software-Health-Technical-Debt-Analyzer](https://github.com/Azo15/ML-Based-Software-Health-Technical-Debt-Analyzer)** | `Python`, `Machine Learning`, `PyDriller` | ML-powered CLI tool analyzing Git history and code complexity metrics (McCabe & Halstead) to estimate Technical Debt & Software Health. |
 | **[Smart-Driver-Monitoring-System](https://github.com/Azo15/Smart-Driver-Monitoring-System)** | `Python`, `OpenCV`, `MediaPipe`, `Arduino` | Real-time AI & IoT driver monitoring system using OpenCV, MediaPipe Face Mesh & Arduino for drowsiness, fatigue, and distraction detection. |
+| **[rice-leaf-disease-classification-dl](https://github.com/Azo15/rice-leaf-disease-classification-dl)** | `Python`, `Deep Learning`, `Optuna`, `Streamlit` | Deep learning-based Rice Leaf Disease classification comparing an Optuna-tuned CNN and Transfer Learning models, deployed via Streamlit. |
+| **[OpenCVPrtactice](https://github.com/Azo15/OpenCVPrtactice)** | `Python`, `OpenCV` | Hands-on computer vision practice repository covering image processing pipelines, filtering, and object/feature detection. |
 | **[ilac-veri-eslestirme](https://github.com/Azo15/ilac-veri-eslestirme)** | `Jupyter Notebook`, `Python`, `NLP` | Data mining project matching two pharmaceutical datasets (TİTCK & ATC) using NLP and Fuzzy Matching algorithms. |
+
+#### 🚁 **Robotics, Engineering & Simulation**
+| Project | Tech Stack | Description |
+| :--- | :--- | :--- |
+| **[quad-tiltrotor-vtol-iha](https://github.com/Azo15/quad-tiltrotor-vtol-iha)** | `Python`, `Aerodynamics`, `STL`, `WebGL` | Quad-tiltrotor VTOL fixed-wing UAV design with parametric aerodynamics, CG/SM balance, propulsion/energy solvers, 3D-printable STL parts, and a WebGL viewer. |
+| **[Aegis-Protocol-Unity3D](https://github.com/Azo15/Aegis-Protocol-Unity3D)** | `C#`, `Unity 6`, `3D` | Sci-fi mech action and base defense game built in Unity 6 for YAZ20405 Game Programming. |
 
 #### 🌐 **Full-Stack & Enterprise Systems**
 | Project | Tech Stack | Description |
 | :--- | :--- | :--- |
+| **[Modern-Blog-Spa-CMS-Enterprise](https://github.com/Azo15/Modern-Blog-Spa-CMS-Enterprise)** | `C#`, `.NET 9.0`, `N-Tier` | Enterprise-level .NET 9.0 N-Tier Architecture Blog and Spa CMS project. |
 | **[Dormitory-Management-System](https://github.com/Azo15/Dormitory-Management-System)** | `Java`, `Swing`, `SQLite`, `MySQL` | Java & Swing-based Dormitory Management System built with 6 software design patterns (Bridge, Factory, Builder, Observer). |
 | **[STAJ22001](https://github.com/Azo15/STAJ22001)** | `Blade`, `Laravel 11`, `Tailwind CSS`, `Alpine.js` | Modern Library Management System featuring multi-role management and a Glassmorphism UI. |
 | **[hastane-ai-platform](https://github.com/Azo15/hastane-ai-platform)** | `Flask`, `LightGBM`, `Anthropic Claude` | Enterprise Hospital AI Platform featuring a No-Show appointment prediction module and an IT support chatbot. |
