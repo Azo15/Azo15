@@ -123,13 +123,6 @@
 ### 📊 GitHub Activity & Metrics
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/Azo15?label=Followers&style=for-the-badge&color=61afef&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAzo15&query=%24.public_repos&label=Repositories&style=for-the-badge&color=98c379&logo=github" alt="Public Repositories" />
-  <img src="https://img.shields.io/github/stars/Azo15?label=Stars&style=for-the-badge&color=e5c07b&logo=github" alt="Stars" />
-  <img src="https://komarev.com/ghpvc/?username=Azo15&color=c678dd&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Azo15&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azo15&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
