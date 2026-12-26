@@ -124,7 +124,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/Azo15?label=Followers&style=for-the-badge&color=61afef&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/Contributions-650%2B-98c379?style=for-the-badge&logo=github" alt="Contributions" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAzo15&query=%24.public_repos&label=Repositories&style=for-the-badge&color=98c379&logo=github" alt="Public Repositories" />
   <img src="https://img.shields.io/github/stars/Azo15?label=Stars&style=for-the-badge&color=e5c07b&logo=github" alt="Stars" />
   <img src="https://komarev.com/ghpvc/?username=Azo15&color=c678dd&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
 </p>
