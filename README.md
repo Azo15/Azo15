@@ -141,9 +141,3 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Azo15&theme=tokyonight" alt="Contribution Activity Graph" />
 </p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:61afef&height=100&section=footer" alt="Footer Wave" />
-</p>
