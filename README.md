@@ -124,7 +124,7 @@
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Azo15&theme=tokyonight" height="175" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Azo15&theme=tokyonight" height="175" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Azo15&theme=tokyonight" height="175" alt="Top Languages" />
 </p>
 
 <p align="center">
