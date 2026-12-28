@@ -37,6 +37,14 @@
 - 🚁 **UAV & Engineering Simulations:** Parametric aerodynamics, propulsion/energy solvers, and 3D WebGL visualization for quad-tiltrotor VTOL systems.
 - 🏗️ **Enterprise & Cloud Architecture:** Scalable `.NET 9.0` N-Tier systems, containerized deployments with Docker, and AI-assisted workflow automation.
 
+#### 🗺️ **2026–2027 Roadmap**
+- [x] Build real-time AI & IoT driver monitoring pipeline (`OpenCV` + `MediaPipe` + `Arduino`)
+- [x] Deploy Optuna-tuned CNN & Transfer Learning classifier via Streamlit
+- [x] Implement parametric Quad-Tiltrotor VTOL UAV solver & WebGL viewer
+- [ ] Containerize ML & CV microservices with Docker + CI/CD pipelines
+- [ ] Optimize edge computer vision models (ONNX / TensorRT) for embedded hardware
+- [ ] Contribute to open-source Python CV & software metrics tooling
+
 ---
 
 ### 🛠️ Languages & Technologies
