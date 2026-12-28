@@ -30,29 +30,6 @@
 
 ---
 
-### 🔭 Currently Learning & Focus Areas
-
-- 🧠 **Computer Vision & Deep Learning:** Real-time object/pose detection with OpenCV & MediaPipe, and hyperparameter-tuned CNN architectures (Optuna + PyTorch/TensorFlow).
-- 📊 **Software Quality & ML Analytics:** Estimating technical debt and software health using Git mining (`PyDriller`) and complexity metrics (McCabe & Halstead).
-- 🚁 **UAV & Engineering Simulations:** Parametric aerodynamics, propulsion/energy solvers, and 3D WebGL visualization for quad-tiltrotor VTOL systems.
-- 🏗️ **Enterprise & Cloud Architecture:** Scalable `.NET 9.0` N-Tier systems, containerized deployments with Docker, and AI-assisted workflow automation.
-
-#### 🗺️ **2026–2027 Roadmap**
-- [x] Build real-time AI & IoT driver monitoring pipeline (`OpenCV` + `MediaPipe` + `Arduino`)
-- [x] Deploy Optuna-tuned CNN & Transfer Learning classifier via Streamlit
-- [x] Implement parametric Quad-Tiltrotor VTOL UAV solver & WebGL viewer
-- [ ] Containerize ML & CV microservices with Docker + CI/CD pipelines
-- [ ] Optimize edge computer vision models (ONNX / TensorRT) for embedded hardware
-- [ ] Contribute to open-source Python CV & software metrics tooling
-
-#### 📚 **Study Notes & Research Repositories**
-- 🖼️ [OpenCVPrtactice](https://github.com/Azo15/OpenCVPrtactice) — Image processing & computer vision experiments
-- 🧪 [klu-yos-term-project](https://github.com/Azo15/klu-yos-term-project) — Software Measurement & Testing notes and verification scripts
-- 🧬 [protein-hydropathy-classifier](https://github.com/Azo15/protein-hydropathy-classifier) — RBF SVM & Kyte–Doolittle hydropathy notebook
-- 🌾 [rice-leaf-disease-classification-dl](https://github.com/Azo15/rice-leaf-disease-classification-dl) — CNN & Transfer Learning ablation study
-
----
-
 ### 🛠️ Languages & Technologies
 
 #### 💻 **Programming Languages**
