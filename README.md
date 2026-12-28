@@ -30,6 +30,15 @@
 
 ---
 
+### 🔭 Currently Learning & Focus Areas
+
+- 🧠 **Computer Vision & Deep Learning:** Real-time object/pose detection with OpenCV & MediaPipe, and hyperparameter-tuned CNN architectures (Optuna + PyTorch/TensorFlow).
+- 📊 **Software Quality & ML Analytics:** Estimating technical debt and software health using Git mining (`PyDriller`) and complexity metrics (McCabe & Halstead).
+- 🚁 **UAV & Engineering Simulations:** Parametric aerodynamics, propulsion/energy solvers, and 3D WebGL visualization for quad-tiltrotor VTOL systems.
+- 🏗️ **Enterprise & Cloud Architecture:** Scalable `.NET 9.0` N-Tier systems, containerized deployments with Docker, and AI-assisted workflow automation.
+
+---
+
 ### 🛠️ Languages & Technologies
 
 #### 💻 **Programming Languages**
