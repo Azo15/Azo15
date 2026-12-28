@@ -45,6 +45,12 @@
 - [ ] Optimize edge computer vision models (ONNX / TensorRT) for embedded hardware
 - [ ] Contribute to open-source Python CV & software metrics tooling
 
+#### 📚 **Study Notes & Research Repositories**
+- 🖼️ [OpenCVPrtactice](https://github.com/Azo15/OpenCVPrtactice) — Image processing & computer vision experiments
+- 🧪 [klu-yos-term-project](https://github.com/Azo15/klu-yos-term-project) — Software Measurement & Testing notes and verification scripts
+- 🧬 [protein-hydropathy-classifier](https://github.com/Azo15/protein-hydropathy-classifier) — RBF SVM & Kyte–Doolittle hydropathy notebook
+- 🌾 [rice-leaf-disease-classification-dl](https://github.com/Azo15/rice-leaf-disease-classification-dl) — CNN & Transfer Learning ablation study
+
 ---
 
 ### 🛠️ Languages & Technologies
